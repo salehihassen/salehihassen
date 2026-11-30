@@ -1,0 +1,53 @@
+name: Update weekly activity
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 8 * * *'
+  push:
+    branches: [main]
+    paths:
+      - activity.config.json
+      - scripts/activity.mjs
+      - .github/workflows/activity.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+      - name: Test collection and rendering
+        run: node --test
+      - name: Collect public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/activity.mjs
+      - name: Commit refreshed profile
+        env:
+          PROFILE_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets/weekly-activity.svg assets/weekly-ai-activity.svg assets/weekly-activity.json
+          if git diff --cached --quiet; then
+            echo 'Activity is already current.'
+            exit 0
+          fi
+          git commit -m 'docs: refresh weekly public activity'
+          git pull --rebase origin "$PROFILE_BRANCH"
+          git push origin "HEAD:$PROFILE_BRANCH"
+

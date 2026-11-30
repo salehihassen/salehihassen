@@ -1,0 +1,8 @@
+# Keep failures visible: do not count 403, 404, or 429 as successful responses.
+accept = ["200..=299"]
+max_retries = 3
+retry_wait_time = 2
+timeout = 30
+max_concurrency = 4
+exclude = ["^http://(localhost|127\\.0\\.0\\.1)(:|/)"]
+

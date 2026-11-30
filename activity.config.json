@@ -1,0 +1,33 @@
+{
+  "username": "salehihassen",
+  "days": 7,
+  "extraRepositories": [],
+  "excludeRepositories": ["salehihassen/salehihassen"],
+  "ignorePaths": [
+    "(^|/)(node_modules|vendor|dist|build|coverage|target|[.]next|[.]venv|venv|__pycache__|_generated)(/|$)",
+    "(^|/)(package-lock\\.json|pnpm-lock\\.yaml|yarn\\.lock|bun\\.lockb?|Cargo\\.lock|poetry\\.lock|uv\\.lock|flake\\.lock|composer\\.lock|Gemfile\\.lock|go\\.sum)$",
+    "\\.(min\\.(js|css)|map|svg|snap|ipynb)$",
+    "(^|/)(generated|__generated__)(/|$)"
+  ],
+  "languages": {
+    "Python": { "extensions": [".py", ".pyi"], "color": "#3572a5" },
+    "JavaScript": { "extensions": [".js", ".mjs", ".cjs", ".jsx"], "color": "#f1e05a" },
+    "TypeScript": { "extensions": [".ts", ".tsx", ".mts", ".cts"], "color": "#3178c6" },
+    "Nix": { "extensions": [".nix"], "color": "#7e7eff" },
+    "Shell": { "extensions": [".sh", ".bash", ".zsh"], "color": "#89e051" },
+    "Go": { "extensions": [".go"], "color": "#00add8" },
+    "Rust": { "extensions": [".rs"], "color": "#dea584" },
+    "C": { "extensions": [".c", ".h"], "color": "#a8b9cc" },
+    "C++": { "extensions": [".cc", ".cpp", ".cxx", ".hpp"], "color": "#f34b7d" },
+    "PowerShell": { "extensions": [".ps1", ".psm1", ".psd1"], "color": "#5391fe" },
+    "Astro": { "extensions": [".astro"], "color": "#ff5a03" },
+    "HTML": { "extensions": [".html", ".htm"], "color": "#e34c26" },
+    "CSS": { "extensions": [".css", ".scss", ".sass"], "color": "#b084eb" },
+    "SQL": { "extensions": [".sql"], "color": "#e38c00" },
+    "Lua": { "extensions": [".lua"], "color": "#8585ff" },
+    "Ruby": { "extensions": [".rb"], "color": "#e87070" },
+    "Verilog": { "extensions": [".v", ".sv", ".vh", ".svh"], "color": "#b2b7f8" },
+    "HCL": { "extensions": [".tf", ".hcl"], "color": "#844fba" },
+    "Dockerfile": { "filenames": ["Dockerfile", "Containerfile"], "color": "#2496ed" }
+  }
+}

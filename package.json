@@ -1,0 +1,16 @@
+{
+  "name": "salehihassen-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "preview": "node scripts/preview.mjs",
+    "activity": "node scripts/activity.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "github-markdown-css": "^5.8.1",
+    "markdown-it": "^14.1.0"
+  }
+}

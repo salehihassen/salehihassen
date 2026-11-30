@@ -1,0 +1,6 @@
+node_modules/
+.lycheecache
+lychee/
+.DS_Store
+.env
+.env.*
