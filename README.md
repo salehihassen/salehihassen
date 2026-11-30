@@ -8,7 +8,7 @@ Interested in self-hosting, developer tooling, AI integrations, and practical au
 
 | Category | Technologies |
 | --- | --- |
-| **Programming languages** | ![Python and TypeScript](https://skillicons.dev/icons?i=python,ts) <img src="assets/rust-crab.svg" alt="Rust (Ferris the crab)" width="48" height="48"> ![Java, JavaScript, C, and C++](https://skillicons.dev/icons?i=java,js,c,cpp) |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python" alt="Python" width="44"> <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="44"> <img src="assets/rust-crab.svg" alt="Rust (Ferris the crab)" width="44"> <img src="https://skillicons.dev/icons?i=java" alt="Java" width="44"> <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="44"> <img src="https://skillicons.dev/icons?i=c" alt="C" width="44"> <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="44"> |
 | **Web & frontend** | ![React.js and Tailwind CSS](https://skillicons.dev/icons?i=react,tailwind) <img src="https://tanstack.com/images/logos/logo-color-600.png" alt="TanStack" width="48" height="48"> ![Astro](https://skillicons.dev/icons?i=astro) |
 | **Infrastructure** | ![Linux, Nix, Docker, Kubernetes, Ansible, PostgreSQL, GitHub Actions, Terraform](https://skillicons.dev/icons?i=linux,nix,docker,kubernetes,ansible,postgres,githubactions,terraform) |
 | **Misc** | ![Git](https://skillicons.dev/icons?i=git) <img src="https://www.kicad.org/favicon-96x96.png" alt="KiCad" width="48" height="48"> <img src="https://raw.githubusercontent.com/FreeCAD/FreeCAD/main/src/Gui/Icons/freecad.svg" alt="FreeCAD" width="48" height="48"> |
