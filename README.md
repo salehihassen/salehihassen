@@ -1,6 +1,6 @@
 # Hi, I'm Saleh 👋
 
-I like to use tech to solve problems.
+I like to solve problems with tech.
 
 Interested in self-hosting, developer tooling, AI integrations, and practical automation.
 
