@@ -1,28 +1,21 @@
 {
-  "commits": 27,
+  "commits": 15,
   "repositories": [
-    "salehihassen/.github",
-    "salehihassen/email-assist",
-    "salehihassen/email-link-helper",
     "salehihassen/homelab-infra",
-    "salehihassen/my-nixos-setup",
-    "salehihassen/navigator",
-    "salehihassen/quotes-store",
-    "salehihassen/saleh-hassen-site",
-    "salehihassen/speakable"
+    "salehihassen/my-nixos-setup"
   ],
   "languages": [
     {
-      "name": "Python",
-      "additions": 1743,
-      "deletions": 17,
-      "color": "#3572a5"
+      "name": "Nix",
+      "additions": 937,
+      "deletions": 156,
+      "color": "#7e7eff"
     },
     {
-      "name": "Nix",
-      "additions": 970,
-      "deletions": 210,
-      "color": "#7e7eff"
+      "name": "Python",
+      "additions": 876,
+      "deletions": 16,
+      "color": "#3572a5"
     },
     {
       "name": "Shell",
@@ -31,28 +24,16 @@
       "color": "#89e051"
     },
     {
-      "name": "JavaScript",
-      "additions": 207,
-      "deletions": 269,
-      "color": "#f1e05a"
-    },
-    {
-      "name": "HTML",
-      "additions": 75,
-      "deletions": 0,
-      "color": "#e34c26"
-    },
-    {
-      "name": "CSS",
-      "additions": 54,
-      "deletions": 0,
-      "color": "#b084eb"
-    },
-    {
       "name": "C",
       "additions": 26,
       "deletions": 0,
       "color": "#a8b9cc"
+    },
+    {
+      "name": "JavaScript",
+      "additions": 18,
+      "deletions": 268,
+      "color": "#f1e05a"
     },
     {
       "name": "Lua",
@@ -61,65 +42,20 @@
       "color": "#8585ff"
     }
   ],
-  "additions": 3506,
-  "deletions": 498,
-  "since": "2026-11-23T00:00:00.000Z",
-  "until": "2026-11-30T00:00:00.000Z",
+  "additions": 2288,
+  "deletions": 442,
+  "since": "2026-11-25T00:00:00.000Z",
+  "until": "2026-12-02T00:00:00.000Z",
   "aiCredits": {
-    "total": 20,
-    "credited": 19,
+    "total": 13,
+    "credited": 13,
     "models": [
-      {
-        "name": "GPT-6.2 Sol",
-        "pullRequests": [
-          {
-            "repository": "salehihassen/.github",
-            "number": 1
-          },
-          {
-            "repository": "salehihassen/email-assist",
-            "number": 2
-          },
-          {
-            "repository": "salehihassen/email-link-helper",
-            "number": 5
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 28
-          },
-          {
-            "repository": "salehihassen/my-nixos-setup",
-            "number": 5
-          },
-          {
-            "repository": "salehihassen/navigator",
-            "number": 16
-          },
-          {
-            "repository": "salehihassen/quotes-store",
-            "number": 1
-          },
-          {
-            "repository": "salehihassen/saleh-hassen-site",
-            "number": 7
-          },
-          {
-            "repository": "salehihassen/speakable",
-            "number": 1
-          }
-        ]
-      },
       {
         "name": "Claude Opus 5.5",
         "pullRequests": [
           {
             "repository": "salehihassen/homelab-infra",
             "number": 24
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 31
           },
           {
             "repository": "salehihassen/homelab-infra",
@@ -136,6 +72,22 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 35
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 36
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 37
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 38
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 39
           },
           {
             "repository": "salehihassen/my-nixos-setup",
