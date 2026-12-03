@@ -1,5 +1,5 @@
 {
-  "commits": 15,
+  "commits": 11,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/my-nixos-setup"
@@ -7,19 +7,13 @@
   "languages": [
     {
       "name": "Nix",
-      "additions": 937,
-      "deletions": 156,
+      "additions": 935,
+      "deletions": 154,
       "color": "#7e7eff"
     },
     {
-      "name": "Python",
-      "additions": 876,
-      "deletions": 16,
-      "color": "#3572a5"
-    },
-    {
       "name": "Shell",
-      "additions": 427,
+      "additions": 415,
       "deletions": 1,
       "color": "#89e051"
     },
@@ -30,10 +24,10 @@
       "color": "#a8b9cc"
     },
     {
-      "name": "JavaScript",
-      "additions": 18,
-      "deletions": 268,
-      "color": "#f1e05a"
+      "name": "Python",
+      "additions": 9,
+      "deletions": 1,
+      "color": "#3572a5"
     },
     {
       "name": "Lua",
@@ -42,25 +36,17 @@
       "color": "#8585ff"
     }
   ],
-  "additions": 2288,
-  "deletions": 442,
-  "since": "2026-11-25T00:00:00.000Z",
-  "until": "2026-12-02T00:00:00.000Z",
+  "additions": 1389,
+  "deletions": 157,
+  "since": "2026-11-26T00:00:00.000Z",
+  "until": "2026-12-03T00:00:00.000Z",
   "aiCredits": {
-    "total": 13,
-    "credited": 13,
+    "total": 9,
+    "credited": 9,
     "models": [
       {
         "name": "Claude Opus 5.5",
         "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 24
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 32
-          },
           {
             "repository": "salehihassen/homelab-infra",
             "number": 33
@@ -96,23 +82,6 @@
           {
             "repository": "salehihassen/my-nixos-setup",
             "number": 7
-          }
-        ]
-      },
-      {
-        "name": "GPT-6.1 Sol",
-        "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 24
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 29
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 30
           }
         ]
       }

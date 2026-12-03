@@ -47,7 +47,7 @@ I'm always experimenting with tools that make everyday work a little easier.
 AI writes most of my code changes. I credit the models I use in my pull request descriptions.
 
 <!-- ACTIVITY:START -->
-**15 commits across 2 public repositories** · 2,288 lines added / 442 deleted in tracked languages.
+**11 commits across 2 public repositories** · 1,389 lines added / 157 deleted in tracked languages.
 
 ![Weekly language activity](assets/weekly-activity.svg)
 
@@ -58,15 +58,14 @@ AI writes most of my code changes. I credit the models I use in my pull request 
 
 | Model | Pull requests |
 | --- | --- |
-| Claude Opus 5.5 | [salehihassen/homelab-infra#24](https://github.com/salehihassen/homelab-infra/pull/24), [salehihassen/homelab-infra#32](https://github.com/salehihassen/homelab-infra/pull/32), [salehihassen/homelab-infra#33](https://github.com/salehihassen/homelab-infra/pull/33), [salehihassen/homelab-infra#34](https://github.com/salehihassen/homelab-infra/pull/34), [salehihassen/homelab-infra#35](https://github.com/salehihassen/homelab-infra/pull/35), [salehihassen/homelab-infra#36](https://github.com/salehihassen/homelab-infra/pull/36), [salehihassen/homelab-infra#37](https://github.com/salehihassen/homelab-infra/pull/37), [salehihassen/homelab-infra#38](https://github.com/salehihassen/homelab-infra/pull/38), [salehihassen/homelab-infra#39](https://github.com/salehihassen/homelab-infra/pull/39), [salehihassen/my-nixos-setup#6](https://github.com/salehihassen/my-nixos-setup/pull/6), [salehihassen/my-nixos-setup#7](https://github.com/salehihassen/my-nixos-setup/pull/7) |
-| GPT-6.1 Sol | [salehihassen/homelab-infra#24](https://github.com/salehihassen/homelab-infra/pull/24), [salehihassen/homelab-infra#29](https://github.com/salehihassen/homelab-infra/pull/29), [salehihassen/homelab-infra#30](https://github.com/salehihassen/homelab-infra/pull/30) |
+| Claude Opus 5.5 | [salehihassen/homelab-infra#33](https://github.com/salehihassen/homelab-infra/pull/33), [salehihassen/homelab-infra#34](https://github.com/salehihassen/homelab-infra/pull/34), [salehihassen/homelab-infra#35](https://github.com/salehihassen/homelab-infra/pull/35), [salehihassen/homelab-infra#36](https://github.com/salehihassen/homelab-infra/pull/36), [salehihassen/homelab-infra#37](https://github.com/salehihassen/homelab-infra/pull/37), [salehihassen/homelab-infra#38](https://github.com/salehihassen/homelab-infra/pull/38), [salehihassen/homelab-infra#39](https://github.com/salehihassen/homelab-infra/pull/39), [salehihassen/my-nixos-setup#6](https://github.com/salehihassen/my-nixos-setup/pull/6), [salehihassen/my-nixos-setup#7](https://github.com/salehihassen/my-nixos-setup/pull/7) |
 
 </details>
 
 <details>
 <summary>How this is measured</summary>
 
-Rolling seven-day window: **2026-11-25 00:00 UTC → 2026-12-02 00:00 UTC**. Updated daily.
+Rolling seven-day window: **2026-11-26 00:00 UTC → 2026-12-03 00:00 UTC**. Updated daily.
 
 My authored, non-merge commits on default branches of public repositories I own, plus any explicitly included public projects. Forks are excluded unless explicitly included. Shared commits are counted once. Commit time determines the window; unmerged branches and coauthor credits are not included.
 

@@ -1,20 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="152" viewBox="0 0 840 152" role="img" aria-labelledby="title desc">
   <title id="title">AI model credits in my past seven days of public pull requests</title>
-  <desc id="desc">Claude Opus 5.5: 11 PRs; GPT-6.1 Sol: 3 PRs</desc>
+  <desc id="desc">Claude Opus 5.5: 9 PRs</desc>
   <style>
     .card{fill:#f6f8fa;stroke:#d1d9e0}.text{fill:#1f2328}.muted{fill:#59636e}.track{fill:#d1d9e0}
     text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-size:13px}
     @media(prefers-color-scheme:dark){.card{fill:#161b22;stroke:#30363d}.text{fill:#e6edf3}.muted{fill:#9198a1}.track{fill:#30363d}}
   </style>
-  <rect class="card" x="0.5" y="0.5" width="839" height="175" rx="10"/>
+  <rect class="card" x="0.5" y="0.5" width="839" height="151" rx="10"/>
   <text class="text" x="24" y="32" style="font-size:15px;font-weight:600">AI model credits · past 7 days</text>
-  <text class="muted" x="24" y="54">13 of 13 merged public PRs name an AI model</text>
+  <text class="muted" x="24" y="54">9 of 9 merged public PRs name an AI model</text>
   <text class="text" x="24" y="86">Claude Opus 5.5</text>
     <rect class="track" x="310" y="76" width="420" height="10" rx="5"/>
-    <rect x="310" y="76" width="355.4" height="10" rx="5" fill="#4f85df"/>
-    <text class="text" x="816" y="86" text-anchor="end">11</text>
-<text class="text" x="24" y="128">GPT-6.1 Sol</text>
-    <rect class="track" x="310" y="118" width="420" height="10" rx="5"/>
-    <rect x="310" y="118" width="96.9" height="10" rx="5" fill="#4f85df"/>
-    <text class="text" x="816" y="128" text-anchor="end">3</text>
+    <rect x="310" y="76" width="420.0" height="10" rx="5" fill="#4f85df"/>
+    <text class="text" x="816" y="86" text-anchor="end">9</text>
 </svg>
