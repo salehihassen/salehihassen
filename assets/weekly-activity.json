@@ -1,5 +1,5 @@
 {
-  "commits": 15,
+  "commits": 12,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/my-nixos-setup"
@@ -13,13 +13,13 @@
     },
     {
       "name": "Nix",
-      "additions": 917,
-      "deletions": 151,
+      "additions": 468,
+      "deletions": 145,
       "color": "#7e7eff"
     },
     {
       "name": "Shell",
-      "additions": 618,
+      "additions": 205,
       "deletions": 18,
       "color": "#89e051"
     },
@@ -30,25 +30,17 @@
       "color": "#8585ff"
     }
   ],
-  "additions": 4277,
-  "deletions": 199,
-  "since": "2026-11-27T00:00:00.000Z",
-  "until": "2026-12-04T00:00:00.000Z",
+  "additions": 3415,
+  "deletions": 193,
+  "since": "2026-11-28T00:00:00.000Z",
+  "until": "2026-12-05T00:00:00.000Z",
   "aiCredits": {
-    "total": 14,
-    "credited": 13,
+    "total": 12,
+    "credited": 11,
     "models": [
       {
         "name": "Claude Opus 5.5",
         "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 33
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 34
-          },
           {
             "repository": "salehihassen/homelab-infra",
             "number": 35
