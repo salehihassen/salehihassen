@@ -1,32 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" role="img" aria-labelledby="title desc">
   <title id="title">Languages in my past seven days of public commits</title>
-  <desc id="desc">Python: 2,738 lines added, 29 deleted; Nix: 255 lines added, 6 deleted; Shell: 205 lines added, 18 deleted; Lua: 4 lines added, 1 deleted</desc>
+  <desc id="desc">Python: 3,014 lines added, 28 deleted; Shell: 203 lines added, 17 deleted; Nix: 11 lines added, 1 deleted</desc>
   <style>
     .card{fill:#f6f8fa;stroke:#d1d9e0}.text{fill:#1f2328}.muted{fill:#59636e}.track{fill:#d1d9e0}
     text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-size:13px}
     @media(prefers-color-scheme:dark){.card{fill:#161b22;stroke:#30363d}.text{fill:#e6edf3}.muted{fill:#9198a1}.track{fill:#30363d}}
   </style>
-  <rect class="card" x="0.5" y="0.5" width="839" height="259" rx="10"/>
+  <rect class="card" x="0.5" y="0.5" width="839" height="217" rx="10"/>
   <text class="text" x="24" y="32" style="font-size:15px;font-weight:600">Language activity · past 7 days</text>
   <text class="muted" x="24" y="54">Share of lines added · deletions tracked separately</text>
   <text class="text" x="24" y="86">Python</text>
     <rect class="track" x="150" y="76" width="420" height="10" rx="5"/>
-    <rect x="150" y="76" width="359.1" height="10" rx="5" fill="#3572a5"/>
-    <text class="text" x="596" y="86">85.5%</text>
-    <text class="muted" x="816" y="86" text-anchor="end">+2,738 / −29</text>
-<text class="text" x="24" y="128">Nix</text>
+    <rect x="150" y="76" width="392.2" height="10" rx="5" fill="#3572a5"/>
+    <text class="text" x="596" y="86">93.4%</text>
+    <text class="muted" x="816" y="86" text-anchor="end">+3,014 / −28</text>
+<text class="text" x="24" y="128">Shell</text>
     <rect class="track" x="150" y="118" width="420" height="10" rx="5"/>
-    <rect x="150" y="118" width="33.4" height="10" rx="5" fill="#7e7eff"/>
-    <text class="text" x="596" y="128">8.0%</text>
-    <text class="muted" x="816" y="128" text-anchor="end">+255 / −6</text>
-<text class="text" x="24" y="170">Shell</text>
+    <rect x="150" y="118" width="26.4" height="10" rx="5" fill="#89e051"/>
+    <text class="text" x="596" y="128">6.3%</text>
+    <text class="muted" x="816" y="128" text-anchor="end">+203 / −17</text>
+<text class="text" x="24" y="170">Nix</text>
     <rect class="track" x="150" y="160" width="420" height="10" rx="5"/>
-    <rect x="150" y="160" width="26.9" height="10" rx="5" fill="#89e051"/>
-    <text class="text" x="596" y="170">6.4%</text>
-    <text class="muted" x="816" y="170" text-anchor="end">+205 / −18</text>
-<text class="text" x="24" y="212">Lua</text>
-    <rect class="track" x="150" y="202" width="420" height="10" rx="5"/>
-    <rect x="150" y="202" width="0.5" height="10" rx="5" fill="#8585ff"/>
-    <text class="text" x="596" y="212">0.1%</text>
-    <text class="muted" x="816" y="212" text-anchor="end">+4 / −1</text>
+    <rect x="150" y="160" width="1.4" height="10" rx="5" fill="#7e7eff"/>
+    <text class="text" x="596" y="170">0.3%</text>
+    <text class="muted" x="816" y="170" text-anchor="end">+11 / −1</text>
 </svg>

@@ -47,7 +47,7 @@ I'm always experimenting with tools that make everyday work a little easier.
 AI writes most of my code changes. I credit the models I use in my pull request descriptions.
 
 <!-- ACTIVITY:START -->
-**11 commits across 2 public repositories** · 3,202 lines added / 54 deleted in tracked languages.
+**10 commits across 2 public repositories** · 3,228 lines added / 46 deleted in tracked languages.
 
 ![Weekly language activity](assets/weekly-activity.svg)
 
@@ -58,7 +58,7 @@ AI writes most of my code changes. I credit the models I use in my pull request 
 
 | Model | Pull requests |
 | --- | --- |
-| Claude Opus 5.5 | [salehihassen/homelab-infra#35](https://github.com/salehihassen/homelab-infra/pull/35), [salehihassen/homelab-infra#36](https://github.com/salehihassen/homelab-infra/pull/36), [salehihassen/homelab-infra#37](https://github.com/salehihassen/homelab-infra/pull/37), [salehihassen/homelab-infra#38](https://github.com/salehihassen/homelab-infra/pull/38), [salehihassen/homelab-infra#39](https://github.com/salehihassen/homelab-infra/pull/39), [salehihassen/homelab-infra#41](https://github.com/salehihassen/homelab-infra/pull/41), [salehihassen/my-nixos-setup#7](https://github.com/salehihassen/my-nixos-setup/pull/7) |
+| Claude Opus 5.5 | [salehihassen/homelab-infra#36](https://github.com/salehihassen/homelab-infra/pull/36), [salehihassen/homelab-infra#37](https://github.com/salehihassen/homelab-infra/pull/37), [salehihassen/homelab-infra#38](https://github.com/salehihassen/homelab-infra/pull/38), [salehihassen/homelab-infra#39](https://github.com/salehihassen/homelab-infra/pull/39), [salehihassen/homelab-infra#41](https://github.com/salehihassen/homelab-infra/pull/41) |
 | Gemini 4 Neon | [salehihassen/homelab-infra#40](https://github.com/salehihassen/homelab-infra/pull/40), [salehihassen/homelab-infra#42](https://github.com/salehihassen/homelab-infra/pull/42), [salehihassen/homelab-infra#43](https://github.com/salehihassen/homelab-infra/pull/43) |
 
 </details>
@@ -66,7 +66,7 @@ AI writes most of my code changes. I credit the models I use in my pull request 
 <details>
 <summary>How this is measured</summary>
 
-Rolling seven-day window: **2026-11-29 00:00 UTC → 2026-12-06 00:00 UTC**. Updated daily.
+Rolling seven-day window: **2026-11-30 00:00 UTC → 2026-12-07 00:00 UTC**. Updated daily.
 
 My authored, non-merge commits on default branches of public repositories I own, plus any explicitly included public projects. Forks are excluded unless explicitly included. Shared commits are counted once. Commit time determines the window; unmerged branches and coauthor credits are not included.
 
