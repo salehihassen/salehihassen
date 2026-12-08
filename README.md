@@ -47,7 +47,7 @@ I'm always experimenting with tools that make everyday work a little easier.
 AI writes most of my code changes. I credit the models I use in my pull request descriptions.
 
 <!-- ACTIVITY:START -->
-**10 commits across 2 public repositories** · 3,228 lines added / 46 deleted in tracked languages.
+**15 commits across 2 public repositories** · 3,706 lines added / 192 deleted in tracked languages.
 
 ![Weekly language activity](assets/weekly-activity.svg)
 
@@ -58,15 +58,16 @@ AI writes most of my code changes. I credit the models I use in my pull request 
 
 | Model | Pull requests |
 | --- | --- |
-| Claude Opus 5.5 | [salehihassen/homelab-infra#36](https://github.com/salehihassen/homelab-infra/pull/36), [salehihassen/homelab-infra#37](https://github.com/salehihassen/homelab-infra/pull/37), [salehihassen/homelab-infra#38](https://github.com/salehihassen/homelab-infra/pull/38), [salehihassen/homelab-infra#39](https://github.com/salehihassen/homelab-infra/pull/39), [salehihassen/homelab-infra#41](https://github.com/salehihassen/homelab-infra/pull/41) |
+| Claude Opus 5.5 | [salehihassen/homelab-infra#37](https://github.com/salehihassen/homelab-infra/pull/37), [salehihassen/homelab-infra#38](https://github.com/salehihassen/homelab-infra/pull/38), [salehihassen/homelab-infra#39](https://github.com/salehihassen/homelab-infra/pull/39), [salehihassen/homelab-infra#41](https://github.com/salehihassen/homelab-infra/pull/41) |
 | Gemini 4 Neon | [salehihassen/homelab-infra#40](https://github.com/salehihassen/homelab-infra/pull/40), [salehihassen/homelab-infra#42](https://github.com/salehihassen/homelab-infra/pull/42), [salehihassen/homelab-infra#43](https://github.com/salehihassen/homelab-infra/pull/43) |
+| GPT-6.2 Sol | [salehihassen/homelab-infra#45](https://github.com/salehihassen/homelab-infra/pull/45), [salehihassen/homelab-infra#46](https://github.com/salehihassen/homelab-infra/pull/46), [salehihassen/my-nixos-setup#8](https://github.com/salehihassen/my-nixos-setup/pull/8) |
 
 </details>
 
 <details>
 <summary>How this is measured</summary>
 
-Rolling seven-day window: **2026-11-30 00:00 UTC → 2026-12-07 00:00 UTC**. Updated daily.
+Rolling seven-day window: **2026-12-01 00:00 UTC → 2026-12-08 00:00 UTC**. Updated daily.
 
 My authored, non-merge commits on default branches of public repositories I own, plus any explicitly included public projects. Forks are excluded unless explicitly included. Shared commits are counted once. Commit time determines the window; unmerged branches and coauthor credits are not included.
 

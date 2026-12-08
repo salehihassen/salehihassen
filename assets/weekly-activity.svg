@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" role="img" aria-labelledby="title desc">
   <title id="title">Languages in my past seven days of public commits</title>
-  <desc id="desc">Python: 3,014 lines added, 28 deleted; Shell: 203 lines added, 17 deleted; Nix: 11 lines added, 1 deleted</desc>
+  <desc id="desc">Python: 3,434 lines added, 158 deleted; Shell: 203 lines added, 17 deleted; Nix: 69 lines added, 17 deleted</desc>
   <style>
     .card{fill:#f6f8fa;stroke:#d1d9e0}.text{fill:#1f2328}.muted{fill:#59636e}.track{fill:#d1d9e0}
     text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-size:13px}
@@ -11,17 +11,17 @@
   <text class="muted" x="24" y="54">Share of lines added · deletions tracked separately</text>
   <text class="text" x="24" y="86">Python</text>
     <rect class="track" x="150" y="76" width="420" height="10" rx="5"/>
-    <rect x="150" y="76" width="392.2" height="10" rx="5" fill="#3572a5"/>
-    <text class="text" x="596" y="86">93.4%</text>
-    <text class="muted" x="816" y="86" text-anchor="end">+3,014 / −28</text>
+    <rect x="150" y="76" width="389.2" height="10" rx="5" fill="#3572a5"/>
+    <text class="text" x="596" y="86">92.7%</text>
+    <text class="muted" x="816" y="86" text-anchor="end">+3,434 / −158</text>
 <text class="text" x="24" y="128">Shell</text>
     <rect class="track" x="150" y="118" width="420" height="10" rx="5"/>
-    <rect x="150" y="118" width="26.4" height="10" rx="5" fill="#89e051"/>
-    <text class="text" x="596" y="128">6.3%</text>
+    <rect x="150" y="118" width="23.0" height="10" rx="5" fill="#89e051"/>
+    <text class="text" x="596" y="128">5.5%</text>
     <text class="muted" x="816" y="128" text-anchor="end">+203 / −17</text>
 <text class="text" x="24" y="170">Nix</text>
     <rect class="track" x="150" y="160" width="420" height="10" rx="5"/>
-    <rect x="150" y="160" width="1.4" height="10" rx="5" fill="#7e7eff"/>
-    <text class="text" x="596" y="170">0.3%</text>
-    <text class="muted" x="816" y="170" text-anchor="end">+11 / −1</text>
+    <rect x="150" y="160" width="7.8" height="10" rx="5" fill="#7e7eff"/>
+    <text class="text" x="596" y="170">1.9%</text>
+    <text class="muted" x="816" y="170" text-anchor="end">+69 / −17</text>
 </svg>
