@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" role="img" aria-labelledby="title desc">
   <title id="title">AI model credits in my past seven days of public pull requests</title>
-  <desc id="desc">Claude Opus 5.5: 4 PRs; Gemini 4 Neon: 3 PRs; GPT-6.2 Sol: 3 PRs</desc>
+  <desc id="desc">Gemini 4 Neon: 3 PRs; GPT-6.2 Sol: 3 PRs; Claude Opus 5.5: 1 PRs</desc>
   <style>
     .card{fill:#f6f8fa;stroke:#d1d9e0}.text{fill:#1f2328}.muted{fill:#59636e}.track{fill:#d1d9e0}
     text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-size:13px}
@@ -8,17 +8,17 @@
   </style>
   <rect class="card" x="0.5" y="0.5" width="839" height="217" rx="10"/>
   <text class="text" x="24" y="32" style="font-size:15px;font-weight:600">AI model credits · past 7 days</text>
-  <text class="muted" x="24" y="54">10 of 11 merged public PRs name an AI model</text>
-  <text class="text" x="24" y="86">Claude Opus 5.5</text>
+  <text class="muted" x="24" y="54">7 of 8 merged public PRs name an AI model</text>
+  <text class="text" x="24" y="86">Gemini 4 Neon</text>
     <rect class="track" x="310" y="76" width="420" height="10" rx="5"/>
-    <rect x="310" y="76" width="152.7" height="10" rx="5" fill="#4f85df"/>
-    <text class="text" x="816" y="86" text-anchor="end">4</text>
-<text class="text" x="24" y="128">Gemini 4 Neon</text>
+    <rect x="310" y="76" width="157.5" height="10" rx="5" fill="#4f85df"/>
+    <text class="text" x="816" y="86" text-anchor="end">3</text>
+<text class="text" x="24" y="128">GPT-6.2 Sol</text>
     <rect class="track" x="310" y="118" width="420" height="10" rx="5"/>
-    <rect x="310" y="118" width="114.5" height="10" rx="5" fill="#4f85df"/>
+    <rect x="310" y="118" width="157.5" height="10" rx="5" fill="#4f85df"/>
     <text class="text" x="816" y="128" text-anchor="end">3</text>
-<text class="text" x="24" y="170">GPT-6.2 Sol</text>
+<text class="text" x="24" y="170">Claude Opus 5.5</text>
     <rect class="track" x="310" y="160" width="420" height="10" rx="5"/>
-    <rect x="310" y="160" width="114.5" height="10" rx="5" fill="#4f85df"/>
-    <text class="text" x="816" y="170" text-anchor="end">3</text>
+    <rect x="310" y="160" width="52.5" height="10" rx="5" fill="#4f85df"/>
+    <text class="text" x="816" y="170" text-anchor="end">1</text>
 </svg>

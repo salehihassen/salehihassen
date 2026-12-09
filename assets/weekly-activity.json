@@ -1,5 +1,5 @@
 {
-  "commits": 15,
+  "commits": 13,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/my-nixos-setup"
@@ -19,40 +19,19 @@
     },
     {
       "name": "Nix",
-      "additions": 69,
-      "deletions": 17,
+      "additions": 58,
+      "deletions": 16,
       "color": "#7e7eff"
     }
   ],
-  "additions": 3706,
-  "deletions": 192,
-  "since": "2026-12-01T00:00:00.000Z",
-  "until": "2026-12-08T00:00:00.000Z",
+  "additions": 3695,
+  "deletions": 191,
+  "since": "2026-12-02T00:00:00.000Z",
+  "until": "2026-12-09T00:00:00.000Z",
   "aiCredits": {
-    "total": 11,
-    "credited": 10,
+    "total": 8,
+    "credited": 7,
     "models": [
-      {
-        "name": "Claude Opus 5.5",
-        "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 37
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 38
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 39
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 41
-          }
-        ]
-      },
       {
         "name": "Gemini 4 Neon",
         "pullRequests": [
@@ -84,6 +63,15 @@
           {
             "repository": "salehihassen/my-nixos-setup",
             "number": 8
+          }
+        ]
+      },
+      {
+        "name": "Claude Opus 5.5",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 41
           }
         ]
       }
