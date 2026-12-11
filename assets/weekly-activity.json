@@ -1,5 +1,5 @@
 {
-  "commits": 13,
+  "commits": 10,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/my-nixos-setup"
@@ -7,48 +7,25 @@
   "languages": [
     {
       "name": "Python",
-      "additions": 3434,
-      "deletions": 158,
+      "additions": 705,
+      "deletions": 130,
       "color": "#3572a5"
     },
     {
-      "name": "Shell",
-      "additions": 203,
-      "deletions": 17,
-      "color": "#89e051"
-    },
-    {
       "name": "Nix",
-      "additions": 58,
+      "additions": 74,
       "deletions": 16,
       "color": "#7e7eff"
     }
   ],
-  "additions": 3695,
-  "deletions": 191,
-  "since": "2026-12-02T00:00:00.000Z",
-  "until": "2026-12-09T00:00:00.000Z",
+  "additions": 779,
+  "deletions": 146,
+  "since": "2026-12-04T00:00:00.000Z",
+  "until": "2026-12-11T00:00:00.000Z",
   "aiCredits": {
-    "total": 8,
-    "credited": 7,
+    "total": 5,
+    "credited": 5,
     "models": [
-      {
-        "name": "Gemini 4 Neon",
-        "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 40
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 42
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 43
-          }
-        ]
-      },
       {
         "name": "GPT-6.2 Sol",
         "pullRequests": [
@@ -71,7 +48,11 @@
         "pullRequests": [
           {
             "repository": "salehihassen/homelab-infra",
-            "number": 41
+            "number": 48
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 49
           }
         ]
       }
