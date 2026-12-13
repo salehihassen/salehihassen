@@ -1,5 +1,5 @@
 {
-  "commits": 12,
+  "commits": 11,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/my-nixos-setup"
@@ -7,30 +7,36 @@
   "languages": [
     {
       "name": "Python",
-      "additions": 708,
+      "additions": 433,
       "deletions": 131,
       "color": "#3572a5"
     },
     {
       "name": "Nix",
-      "additions": 75,
+      "additions": 133,
       "deletions": 16,
       "color": "#7e7eff"
     },
     {
       "name": "Shell",
-      "additions": 16,
+      "additions": 44,
       "deletions": 0,
       "color": "#89e051"
+    },
+    {
+      "name": "Dockerfile",
+      "additions": 9,
+      "deletions": 0,
+      "color": "#2496ed"
     }
   ],
-  "additions": 799,
+  "additions": 619,
   "deletions": 147,
-  "since": "2026-12-05T00:00:00.000Z",
-  "until": "2026-12-12T00:00:00.000Z",
+  "since": "2026-12-06T00:00:00.000Z",
+  "until": "2026-12-13T00:00:00.000Z",
   "aiCredits": {
-    "total": 7,
-    "credited": 7,
+    "total": 8,
+    "credited": 8,
     "models": [
       {
         "name": "Claude Opus 5.5",
@@ -50,6 +56,10 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 51
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 52
           }
         ]
       },
