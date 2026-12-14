@@ -1,5 +1,5 @@
 {
-  "commits": 11,
+  "commits": 13,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/my-nixos-setup"
@@ -7,8 +7,8 @@
   "languages": [
     {
       "name": "Python",
-      "additions": 433,
-      "deletions": 131,
+      "additions": 670,
+      "deletions": 148,
       "color": "#3572a5"
     },
     {
@@ -30,13 +30,13 @@
       "color": "#2496ed"
     }
   ],
-  "additions": 619,
-  "deletions": 147,
-  "since": "2026-12-06T00:00:00.000Z",
-  "until": "2026-12-13T00:00:00.000Z",
+  "additions": 856,
+  "deletions": 164,
+  "since": "2026-12-07T00:00:00.000Z",
+  "until": "2026-12-14T00:00:00.000Z",
   "aiCredits": {
-    "total": 8,
-    "credited": 8,
+    "total": 10,
+    "credited": 10,
     "models": [
       {
         "name": "Claude Opus 5.5",
@@ -60,6 +60,10 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 52
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 53
           }
         ]
       },
@@ -73,6 +77,10 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 46
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 47
           },
           {
             "repository": "salehihassen/my-nixos-setup",
