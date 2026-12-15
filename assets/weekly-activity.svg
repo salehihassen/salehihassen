@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-labelledby="title desc">
   <title id="title">Languages in my past seven days of public commits</title>
-  <desc id="desc">Python: 670 lines added, 148 deleted; Nix: 133 lines added, 16 deleted; Shell: 44 lines added, 0 deleted; Dockerfile: 9 lines added, 0 deleted</desc>
+  <desc id="desc">Python: 771 lines added, 73 deleted; Nix: 81 lines added, 7 deleted; Shell: 52 lines added, 32 deleted; Dockerfile: 9 lines added, 9 deleted</desc>
   <style>
     .card{fill:#f6f8fa;stroke:#d1d9e0}.text{fill:#1f2328}.muted{fill:#59636e}.track{fill:#d1d9e0}
     text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-size:13px}
@@ -11,22 +11,22 @@
   <text class="muted" x="24" y="54">Share of lines added · deletions tracked separately</text>
   <text class="text" x="24" y="86">Python</text>
     <rect class="track" x="150" y="76" width="420" height="10" rx="5"/>
-    <rect x="150" y="76" width="328.7" height="10" rx="5" fill="#3572a5"/>
-    <text class="text" x="596" y="86">78.3%</text>
-    <text class="muted" x="816" y="86" text-anchor="end">+670 / −148</text>
+    <rect x="150" y="76" width="354.7" height="10" rx="5" fill="#3572a5"/>
+    <text class="text" x="596" y="86">84.4%</text>
+    <text class="muted" x="816" y="86" text-anchor="end">+771 / −73</text>
 <text class="text" x="24" y="128">Nix</text>
     <rect class="track" x="150" y="118" width="420" height="10" rx="5"/>
-    <rect x="150" y="118" width="65.3" height="10" rx="5" fill="#7e7eff"/>
-    <text class="text" x="596" y="128">15.5%</text>
-    <text class="muted" x="816" y="128" text-anchor="end">+133 / −16</text>
+    <rect x="150" y="118" width="37.3" height="10" rx="5" fill="#7e7eff"/>
+    <text class="text" x="596" y="128">8.9%</text>
+    <text class="muted" x="816" y="128" text-anchor="end">+81 / −7</text>
 <text class="text" x="24" y="170">Shell</text>
     <rect class="track" x="150" y="160" width="420" height="10" rx="5"/>
-    <rect x="150" y="160" width="21.6" height="10" rx="5" fill="#89e051"/>
-    <text class="text" x="596" y="170">5.1%</text>
-    <text class="muted" x="816" y="170" text-anchor="end">+44 / −0</text>
+    <rect x="150" y="160" width="23.9" height="10" rx="5" fill="#89e051"/>
+    <text class="text" x="596" y="170">5.7%</text>
+    <text class="muted" x="816" y="170" text-anchor="end">+52 / −32</text>
 <text class="text" x="24" y="212">Dockerfile</text>
     <rect class="track" x="150" y="202" width="420" height="10" rx="5"/>
-    <rect x="150" y="202" width="4.4" height="10" rx="5" fill="#2496ed"/>
-    <text class="text" x="596" y="212">1.1%</text>
-    <text class="muted" x="816" y="212" text-anchor="end">+9 / −0</text>
+    <rect x="150" y="202" width="4.1" height="10" rx="5" fill="#2496ed"/>
+    <text class="text" x="596" y="212">1.0%</text>
+    <text class="muted" x="816" y="212" text-anchor="end">+9 / −9</text>
 </svg>

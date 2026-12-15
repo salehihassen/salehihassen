@@ -1,5 +1,5 @@
 {
-  "commits": 13,
+  "commits": 11,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/my-nixos-setup"
@@ -7,36 +7,36 @@
   "languages": [
     {
       "name": "Python",
-      "additions": 670,
-      "deletions": 148,
+      "additions": 771,
+      "deletions": 73,
       "color": "#3572a5"
     },
     {
       "name": "Nix",
-      "additions": 133,
-      "deletions": 16,
+      "additions": 81,
+      "deletions": 7,
       "color": "#7e7eff"
     },
     {
       "name": "Shell",
-      "additions": 44,
-      "deletions": 0,
+      "additions": 52,
+      "deletions": 32,
       "color": "#89e051"
     },
     {
       "name": "Dockerfile",
       "additions": 9,
-      "deletions": 0,
+      "deletions": 9,
       "color": "#2496ed"
     }
   ],
-  "additions": 856,
-  "deletions": 164,
-  "since": "2026-12-07T00:00:00.000Z",
-  "until": "2026-12-14T00:00:00.000Z",
+  "additions": 913,
+  "deletions": 121,
+  "since": "2026-12-08T00:00:00.000Z",
+  "until": "2026-12-15T00:00:00.000Z",
   "aiCredits": {
-    "total": 10,
-    "credited": 10,
+    "total": 9,
+    "credited": 9,
     "models": [
       {
         "name": "Claude Opus 5.5",
@@ -64,6 +64,19 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 53
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 54
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 55
           }
         ]
       },
@@ -72,19 +85,7 @@
         "pullRequests": [
           {
             "repository": "salehihassen/homelab-infra",
-            "number": 45
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 46
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
             "number": 47
-          },
-          {
-            "repository": "salehihassen/my-nixos-setup",
-            "number": 8
           }
         ]
       }
