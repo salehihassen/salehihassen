@@ -1,5 +1,5 @@
 {
-  "commits": 16,
+  "commits": 15,
   "repositories": [
     "salehihassen/dune-rex",
     "salehihassen/homelab-infra",
@@ -46,19 +46,15 @@
   ],
   "additions": 2630,
   "deletions": 127,
-  "since": "2026-12-09T00:00:00.000Z",
-  "until": "2026-12-16T00:00:00.000Z",
+  "since": "2026-12-10T00:00:00.000Z",
+  "until": "2026-12-17T00:00:00.000Z",
   "aiCredits": {
-    "total": 12,
-    "credited": 11,
+    "total": 11,
+    "credited": 10,
     "models": [
       {
         "name": "Claude Opus 5.5",
         "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 48
-          },
           {
             "repository": "salehihassen/homelab-infra",
             "number": 49

@@ -47,7 +47,7 @@ I'm always experimenting with tools that make everyday work a little easier.
 AI writes most of my code changes. I credit the models I use in my pull request descriptions.
 
 <!-- ACTIVITY:START -->
-**16 commits across 4 public repositories** · 2,630 lines added / 127 deleted in tracked languages.
+**15 commits across 4 public repositories** · 2,630 lines added / 127 deleted in tracked languages.
 
 ![Weekly language activity](assets/weekly-activity.svg)
 
@@ -58,7 +58,7 @@ AI writes most of my code changes. I credit the models I use in my pull request 
 
 | Model | Pull requests |
 | --- | --- |
-| Claude Opus 5.5 | [salehihassen/homelab-infra#48](https://github.com/salehihassen/homelab-infra/pull/48), [salehihassen/homelab-infra#49](https://github.com/salehihassen/homelab-infra/pull/49), [salehihassen/homelab-infra#50](https://github.com/salehihassen/homelab-infra/pull/50), [salehihassen/homelab-infra#51](https://github.com/salehihassen/homelab-infra/pull/51), [salehihassen/homelab-infra#52](https://github.com/salehihassen/homelab-infra/pull/52), [salehihassen/homelab-infra#53](https://github.com/salehihassen/homelab-infra/pull/53), [salehihassen/homelab-infra#54](https://github.com/salehihassen/homelab-infra/pull/54) |
+| Claude Opus 5.5 | [salehihassen/homelab-infra#49](https://github.com/salehihassen/homelab-infra/pull/49), [salehihassen/homelab-infra#50](https://github.com/salehihassen/homelab-infra/pull/50), [salehihassen/homelab-infra#51](https://github.com/salehihassen/homelab-infra/pull/51), [salehihassen/homelab-infra#52](https://github.com/salehihassen/homelab-infra/pull/52), [salehihassen/homelab-infra#53](https://github.com/salehihassen/homelab-infra/pull/53), [salehihassen/homelab-infra#54](https://github.com/salehihassen/homelab-infra/pull/54) |
 | Gemini 4 Neon | [salehihassen/homelab-infra#55](https://github.com/salehihassen/homelab-infra/pull/55), [salehihassen/homelab-infra#58](https://github.com/salehihassen/homelab-infra/pull/58) |
 | GPT-6.2 Sol | [salehihassen/homelab-infra#47](https://github.com/salehihassen/homelab-infra/pull/47) |
 | Kimi K3.1 Pro | [salehihassen/saleh-hassen-site#8](https://github.com/salehihassen/saleh-hassen-site/pull/8) |
@@ -68,7 +68,7 @@ AI writes most of my code changes. I credit the models I use in my pull request 
 <details>
 <summary>How this is measured</summary>
 
-Rolling seven-day window: **2026-12-09 00:00 UTC → 2026-12-16 00:00 UTC**. Updated daily.
+Rolling seven-day window: **2026-12-10 00:00 UTC → 2026-12-17 00:00 UTC**. Updated daily.
 
 My authored, non-merge commits on default branches of public repositories I own, plus any explicitly included public projects. Forks are excluded unless explicitly included. Shared commits are counted once. Commit time determines the window; unmerged branches and coauthor credits are not included.
 
