@@ -1,5 +1,5 @@
 {
-  "commits": 15,
+  "commits": 14,
   "repositories": [
     "salehihassen/dune-rex",
     "salehihassen/homelab-infra",
@@ -27,7 +27,7 @@
     },
     {
       "name": "Nix",
-      "additions": 81,
+      "additions": 65,
       "deletions": 7,
       "color": "#7e7eff"
     },
@@ -44,21 +44,17 @@
       "color": "#2496ed"
     }
   ],
-  "additions": 2630,
+  "additions": 2614,
   "deletions": 127,
-  "since": "2026-12-10T00:00:00.000Z",
-  "until": "2026-12-17T00:00:00.000Z",
+  "since": "2026-12-11T00:00:00.000Z",
+  "until": "2026-12-18T00:00:00.000Z",
   "aiCredits": {
-    "total": 11,
-    "credited": 10,
+    "total": 10,
+    "credited": 9,
     "models": [
       {
         "name": "Claude Opus 5.5",
         "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 49
-          },
           {
             "repository": "salehihassen/homelab-infra",
             "number": 50
