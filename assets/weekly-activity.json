@@ -1,5 +1,5 @@
 {
-  "commits": 14,
+  "commits": 13,
   "repositories": [
     "salehihassen/dune-rex",
     "salehihassen/homelab-infra",
@@ -15,8 +15,8 @@
     },
     {
       "name": "Python",
-      "additions": 949,
-      "deletions": 78,
+      "additions": 946,
+      "deletions": 77,
       "color": "#3572a5"
     },
     {
@@ -27,13 +27,13 @@
     },
     {
       "name": "Nix",
-      "additions": 65,
+      "additions": 64,
       "deletions": 7,
       "color": "#7e7eff"
     },
     {
       "name": "Shell",
-      "additions": 52,
+      "additions": 36,
       "deletions": 32,
       "color": "#89e051"
     },
@@ -44,25 +44,17 @@
       "color": "#2496ed"
     }
   ],
-  "additions": 2614,
-  "deletions": 127,
-  "since": "2026-12-11T00:00:00.000Z",
-  "until": "2026-12-18T00:00:00.000Z",
+  "additions": 2594,
+  "deletions": 126,
+  "since": "2026-12-12T00:00:00.000Z",
+  "until": "2026-12-19T00:00:00.000Z",
   "aiCredits": {
-    "total": 10,
-    "credited": 9,
+    "total": 9,
+    "credited": 8,
     "models": [
       {
         "name": "Claude Opus 5.5",
         "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 50
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 51
-          },
           {
             "repository": "salehihassen/homelab-infra",
             "number": 52
@@ -87,6 +79,15 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 58
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 (Codex)",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 60
           }
         ]
       },
