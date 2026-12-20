@@ -15,7 +15,7 @@
     },
     {
       "name": "Python",
-      "additions": 946,
+      "additions": 936,
       "deletions": 77,
       "color": "#3572a5"
     },
@@ -26,39 +26,35 @@
       "color": "#f1e05a"
     },
     {
+      "name": "Dockerfile",
+      "additions": 14,
+      "deletions": 9,
+      "color": "#2496ed"
+    },
+    {
       "name": "Nix",
-      "additions": 64,
-      "deletions": 7,
+      "additions": 11,
+      "deletions": 8,
       "color": "#7e7eff"
     },
     {
       "name": "Shell",
-      "additions": 36,
+      "additions": 8,
       "deletions": 32,
       "color": "#89e051"
-    },
-    {
-      "name": "Dockerfile",
-      "additions": 23,
-      "deletions": 9,
-      "color": "#2496ed"
     }
   ],
-  "additions": 2594,
-  "deletions": 126,
-  "since": "2026-12-12T00:00:00.000Z",
-  "until": "2026-12-19T00:00:00.000Z",
+  "additions": 2494,
+  "deletions": 127,
+  "since": "2026-12-13T00:00:00.000Z",
+  "until": "2026-12-20T00:00:00.000Z",
   "aiCredits": {
-    "total": 9,
-    "credited": 8,
+    "total": 8,
+    "credited": 7,
     "models": [
       {
         "name": "Claude Opus 5.5",
         "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 52
-          },
           {
             "repository": "salehihassen/homelab-infra",
             "number": 53
