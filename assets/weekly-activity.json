@@ -1,5 +1,5 @@
 {
-  "commits": 13,
+  "commits": 9,
   "repositories": [
     "salehihassen/dune-rex",
     "salehihassen/homelab-infra",
@@ -15,63 +15,44 @@
       "color": "#e34c26"
     },
     {
-      "name": "Python",
-      "additions": 699,
-      "deletions": 60,
-      "color": "#3572a5"
-    },
-    {
       "name": "JavaScript",
       "additions": 416,
       "deletions": 1,
       "color": "#f1e05a"
     },
     {
+      "name": "Python",
+      "additions": 178,
+      "deletions": 5,
+      "color": "#3572a5"
+    },
+    {
       "name": "Dockerfile",
       "additions": 14,
-      "deletions": 9,
+      "deletions": 0,
       "color": "#2496ed"
     },
     {
       "name": "Nix",
-      "additions": 11,
-      "deletions": 8,
+      "additions": 5,
+      "deletions": 1,
       "color": "#7e7eff"
-    },
-    {
-      "name": "Shell",
-      "additions": 8,
-      "deletions": 32,
-      "color": "#89e051"
     }
   ],
-  "additions": 2257,
-  "deletions": 110,
-  "since": "2026-12-14T00:00:00.000Z",
-  "until": "2026-12-21T00:00:00.000Z",
+  "additions": 1722,
+  "deletions": 7,
+  "since": "2026-12-15T00:00:00.000Z",
+  "until": "2026-12-22T00:00:00.000Z",
   "aiCredits": {
-    "total": 7,
-    "credited": 5,
+    "total": 5,
+    "credited": 3,
     "models": [
       {
         "name": "Gemini 4 Neon",
         "pullRequests": [
           {
             "repository": "salehihassen/homelab-infra",
-            "number": 55
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
             "number": 58
-          }
-        ]
-      },
-      {
-        "name": "Claude Opus 5.5",
-        "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 54
           }
         ]
       },
