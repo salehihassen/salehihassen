@@ -47,7 +47,7 @@ I'm always experimenting with tools that make everyday work a little easier.
 AI writes most of my code changes. I credit the models I use in my pull request descriptions.
 
 <!-- ACTIVITY:START -->
-**9 commits across 5 public repositories** · 1,722 lines added / 7 deleted in tracked languages.
+**4 commits across 3 public repositories** · 5 lines added / 1 deleted in tracked languages.
 
 ![Weekly language activity](assets/weekly-activity.svg)
 
@@ -58,16 +58,14 @@ AI writes most of my code changes. I credit the models I use in my pull request 
 
 | Model | Pull requests |
 | --- | --- |
-| Gemini 4 Neon | [salehihassen/homelab-infra#58](https://github.com/salehihassen/homelab-infra/pull/58) |
 | GPT-6.1 (Codex) | [salehihassen/homelab-infra#60](https://github.com/salehihassen/homelab-infra/pull/60) |
-| Kimi K3.1 Pro | [salehihassen/saleh-hassen-site#8](https://github.com/salehihassen/saleh-hassen-site/pull/8) |
 
 </details>
 
 <details>
 <summary>How this is measured</summary>
 
-Rolling seven-day window: **2026-12-15 00:00 UTC → 2026-12-22 00:00 UTC**. Updated daily.
+Rolling seven-day window: **2026-12-16 00:00 UTC → 2026-12-23 00:00 UTC**. Updated daily.
 
 My authored, non-merge commits on default branches of public repositories I own, plus any explicitly included public projects. Forks are excluded unless explicitly included. Shared commits are counted once. Commit time determines the window; unmerged branches and coauthor credits are not included.
 

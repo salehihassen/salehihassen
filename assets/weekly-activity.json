@@ -1,37 +1,11 @@
 {
-  "commits": 9,
+  "commits": 4,
   "repositories": [
-    "salehihassen/dune-rex",
     "salehihassen/homelab-infra",
     "salehihassen/my-nixos-setup",
-    "salehihassen/saleh-hassen-site",
     "salehihassen/soundboard-button"
   ],
   "languages": [
-    {
-      "name": "HTML",
-      "additions": 1109,
-      "deletions": 0,
-      "color": "#e34c26"
-    },
-    {
-      "name": "JavaScript",
-      "additions": 416,
-      "deletions": 1,
-      "color": "#f1e05a"
-    },
-    {
-      "name": "Python",
-      "additions": 178,
-      "deletions": 5,
-      "color": "#3572a5"
-    },
-    {
-      "name": "Dockerfile",
-      "additions": 14,
-      "deletions": 0,
-      "color": "#2496ed"
-    },
     {
       "name": "Nix",
       "additions": 5,
@@ -39,38 +13,20 @@
       "color": "#7e7eff"
     }
   ],
-  "additions": 1722,
-  "deletions": 7,
-  "since": "2026-12-15T00:00:00.000Z",
-  "until": "2026-12-22T00:00:00.000Z",
+  "additions": 5,
+  "deletions": 1,
+  "since": "2026-12-16T00:00:00.000Z",
+  "until": "2026-12-23T00:00:00.000Z",
   "aiCredits": {
-    "total": 5,
-    "credited": 3,
+    "total": 2,
+    "credited": 1,
     "models": [
-      {
-        "name": "Gemini 4 Neon",
-        "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 58
-          }
-        ]
-      },
       {
         "name": "GPT-6.1 (Codex)",
         "pullRequests": [
           {
             "repository": "salehihassen/homelab-infra",
             "number": 60
-          }
-        ]
-      },
-      {
-        "name": "Kimi K3.1 Pro",
-        "pullRequests": [
-          {
-            "repository": "salehihassen/saleh-hassen-site",
-            "number": 8
           }
         ]
       }
