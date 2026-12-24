@@ -1,5 +1,5 @@
 {
-  "commits": 4,
+  "commits": 9,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/my-nixos-setup",
@@ -7,26 +7,64 @@
   ],
   "languages": [
     {
+      "name": "Python",
+      "additions": 451,
+      "deletions": 938,
+      "color": "#3572a5"
+    },
+    {
       "name": "Nix",
-      "additions": 5,
-      "deletions": 1,
+      "additions": 16,
+      "deletions": 2,
       "color": "#7e7eff"
+    },
+    {
+      "name": "Shell",
+      "additions": 0,
+      "deletions": 3,
+      "color": "#89e051"
     }
   ],
-  "additions": 5,
-  "deletions": 1,
-  "since": "2026-12-16T00:00:00.000Z",
-  "until": "2026-12-23T00:00:00.000Z",
+  "additions": 467,
+  "deletions": 943,
+  "since": "2026-12-17T00:00:00.000Z",
+  "until": "2026-12-24T00:00:00.000Z",
   "aiCredits": {
-    "total": 2,
-    "credited": 1,
+    "total": 6,
+    "credited": 5,
     "models": [
+      {
+        "name": "Claude Opus 5.5",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 57
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 62
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 63
+          }
+        ]
+      },
       {
         "name": "GPT-6.1 (Codex)",
         "pullRequests": [
           {
             "repository": "salehihassen/homelab-infra",
             "number": 60
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.3 Astra",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 56
           }
         ]
       }
