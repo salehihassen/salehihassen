@@ -47,7 +47,7 @@ I'm always experimenting with tools that make everyday work a little easier.
 AI writes most of my code changes. I credit the models I use in my pull request descriptions.
 
 <!-- ACTIVITY:START -->
-**9 commits across 3 public repositories** · 467 lines added / 943 deleted in tracked languages.
+**12 commits across 3 public repositories** · 660 lines added / 967 deleted in tracked languages.
 
 ![Weekly language activity](assets/weekly-activity.svg)
 
@@ -58,7 +58,7 @@ AI writes most of my code changes. I credit the models I use in my pull request 
 
 | Model | Pull requests |
 | --- | --- |
-| Claude Opus 5.5 | [salehihassen/homelab-infra#57](https://github.com/salehihassen/homelab-infra/pull/57), [salehihassen/homelab-infra#62](https://github.com/salehihassen/homelab-infra/pull/62), [salehihassen/homelab-infra#63](https://github.com/salehihassen/homelab-infra/pull/63) |
+| Claude Opus 5.5 | [salehihassen/homelab-infra#57](https://github.com/salehihassen/homelab-infra/pull/57), [salehihassen/homelab-infra#59](https://github.com/salehihassen/homelab-infra/pull/59), [salehihassen/homelab-infra#62](https://github.com/salehihassen/homelab-infra/pull/62), [salehihassen/homelab-infra#63](https://github.com/salehihassen/homelab-infra/pull/63), [salehihassen/homelab-infra#64](https://github.com/salehihassen/homelab-infra/pull/64), [salehihassen/homelab-infra#65](https://github.com/salehihassen/homelab-infra/pull/65) |
 | GPT-6.1 (Codex) | [salehihassen/homelab-infra#60](https://github.com/salehihassen/homelab-infra/pull/60) |
 | GPT-6.3 Astra | [salehihassen/homelab-infra#56](https://github.com/salehihassen/homelab-infra/pull/56) |
 
@@ -67,7 +67,7 @@ AI writes most of my code changes. I credit the models I use in my pull request 
 <details>
 <summary>How this is measured</summary>
 
-Rolling seven-day window: **2026-12-17 00:00 UTC → 2026-12-24 00:00 UTC**. Updated daily.
+Rolling seven-day window: **2026-12-18 00:00 UTC → 2026-12-25 00:00 UTC**. Updated daily.
 
 My authored, non-merge commits on default branches of public repositories I own, plus any explicitly included public projects. Forks are excluded unless explicitly included. Shared commits are counted once. Commit time determines the window; unmerged branches and coauthor credits are not included.
 
