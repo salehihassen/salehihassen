@@ -1,9 +1,8 @@
 {
-  "commits": 12,
+  "commits": 10,
   "repositories": [
     "salehihassen/homelab-infra",
-    "salehihassen/my-nixos-setup",
-    "salehihassen/soundboard-button"
+    "salehihassen/my-nixos-setup"
   ],
   "languages": [
     {
@@ -27,11 +26,11 @@
   ],
   "additions": 660,
   "deletions": 967,
-  "since": "2026-12-18T00:00:00.000Z",
-  "until": "2026-12-25T00:00:00.000Z",
+  "since": "2026-12-19T00:00:00.000Z",
+  "until": "2026-12-26T00:00:00.000Z",
   "aiCredits": {
-    "total": 9,
-    "credited": 8,
+    "total": 7,
+    "credited": 7,
     "models": [
       {
         "name": "Claude Opus 5.5",
@@ -59,15 +58,6 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 65
-          }
-        ]
-      },
-      {
-        "name": "GPT-6.1 (Codex)",
-        "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 60
           }
         ]
       },
