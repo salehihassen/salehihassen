@@ -1,5 +1,5 @@
 {
-  "commits": 10,
+  "commits": 9,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/my-nixos-setup"
@@ -13,8 +13,8 @@
     },
     {
       "name": "Nix",
-      "additions": 16,
-      "deletions": 2,
+      "additions": 11,
+      "deletions": 1,
       "color": "#7e7eff"
     },
     {
@@ -24,10 +24,10 @@
       "color": "#89e051"
     }
   ],
-  "additions": 660,
-  "deletions": 967,
-  "since": "2026-12-19T00:00:00.000Z",
-  "until": "2026-12-26T00:00:00.000Z",
+  "additions": 655,
+  "deletions": 966,
+  "since": "2026-12-20T00:00:00.000Z",
+  "until": "2026-12-27T00:00:00.000Z",
   "aiCredits": {
     "total": 7,
     "credited": 7,
