@@ -1,20 +1,39 @@
 {
-  "commits": 9,
+  "commits": 16,
   "repositories": [
     "salehihassen/homelab-infra",
+    "salehihassen/jobtrail",
     "salehihassen/my-nixos-setup"
   ],
   "languages": [
     {
+      "name": "TypeScript",
+      "additions": 8763,
+      "deletions": 11,
+      "color": "#3178c6"
+    },
+    {
       "name": "Python",
-      "additions": 641,
-      "deletions": 961,
+      "additions": 768,
+      "deletions": 966,
       "color": "#3572a5"
     },
     {
+      "name": "JavaScript",
+      "additions": 266,
+      "deletions": 3,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "CSS",
+      "additions": 264,
+      "deletions": 0,
+      "color": "#b084eb"
+    },
+    {
       "name": "Nix",
-      "additions": 11,
-      "deletions": 1,
+      "additions": 13,
+      "deletions": 2,
       "color": "#7e7eff"
     },
     {
@@ -24,13 +43,13 @@
       "color": "#89e051"
     }
   ],
-  "additions": 655,
-  "deletions": 966,
-  "since": "2026-12-20T00:00:00.000Z",
-  "until": "2026-12-27T00:00:00.000Z",
+  "additions": 10077,
+  "deletions": 986,
+  "since": "2026-12-21T00:00:00.000Z",
+  "until": "2026-12-28T00:00:00.000Z",
   "aiCredits": {
-    "total": 7,
-    "credited": 7,
+    "total": 11,
+    "credited": 10,
     "models": [
       {
         "name": "Claude Opus 5.5",
@@ -58,6 +77,10 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 65
+          },
+          {
+            "repository": "salehihassen/jobtrail",
+            "number": 3
           }
         ]
       },
@@ -67,6 +90,32 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 56
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 70
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 72
+          }
+        ]
+      },
+      {
+        "name": "Claude Opus 5.6",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 72
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 72
           }
         ]
       }
