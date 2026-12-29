@@ -1,5 +1,5 @@
 {
-  "commits": 16,
+  "commits": 24,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/jobtrail",
@@ -8,14 +8,14 @@
   "languages": [
     {
       "name": "TypeScript",
-      "additions": 8763,
-      "deletions": 11,
+      "additions": 8846,
+      "deletions": 53,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "additions": 768,
-      "deletions": 966,
+      "additions": 2151,
+      "deletions": 975,
       "color": "#3572a5"
     },
     {
@@ -38,18 +38,18 @@
     },
     {
       "name": "Shell",
-      "additions": 3,
-      "deletions": 4,
+      "additions": 9,
+      "deletions": 5,
       "color": "#89e051"
     }
   ],
-  "additions": 10077,
-  "deletions": 986,
-  "since": "2026-12-21T00:00:00.000Z",
-  "until": "2026-12-28T00:00:00.000Z",
+  "additions": 11549,
+  "deletions": 1038,
+  "since": "2026-12-22T00:00:00.000Z",
+  "until": "2026-12-29T00:00:00.000Z",
   "aiCredits": {
-    "total": 11,
-    "credited": 10,
+    "total": 18,
+    "credited": 17,
     "models": [
       {
         "name": "Claude Opus 5.5",
@@ -79,8 +79,66 @@
             "number": 65
           },
           {
+            "repository": "salehihassen/homelab-infra",
+            "number": 67
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 73
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 75
+          },
+          {
             "repository": "salehihassen/jobtrail",
             "number": 3
+          },
+          {
+            "repository": "salehihassen/jobtrail",
+            "number": 4
+          },
+          {
+            "repository": "salehihassen/jobtrail",
+            "number": 5
+          }
+        ]
+      },
+      {
+        "name": "Claude Opus 5.6",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 68
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 69
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 72
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 73
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 Neon",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 72
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 73
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 75
           }
         ]
       },
@@ -102,20 +160,15 @@
         ]
       },
       {
-        "name": "Claude Opus 5.6",
+        "name": "GPT-6.2 Sol",
         "pullRequests": [
           {
             "repository": "salehihassen/homelab-infra",
-            "number": 72
-          }
-        ]
-      },
-      {
-        "name": "Gemini 4 Neon",
-        "pullRequests": [
+            "number": 73
+          },
           {
             "repository": "salehihassen/homelab-infra",
-            "number": 72
+            "number": 75
           }
         ]
       }

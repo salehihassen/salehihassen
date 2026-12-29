@@ -47,7 +47,7 @@ I'm always experimenting with tools that make everyday work a little easier.
 AI writes most of my code changes. I credit the models I use in my pull request descriptions.
 
 <!-- ACTIVITY:START -->
-**16 commits across 3 public repositories** · 10,077 lines added / 986 deleted in tracked languages.
+**24 commits across 3 public repositories** · 11,549 lines added / 1,038 deleted in tracked languages.
 
 ![Weekly language activity](assets/weekly-activity.svg)
 
@@ -58,17 +58,18 @@ AI writes most of my code changes. I credit the models I use in my pull request 
 
 | Model | Pull requests |
 | --- | --- |
-| Claude Opus 5.5 | [salehihassen/homelab-infra#57](https://github.com/salehihassen/homelab-infra/pull/57), [salehihassen/homelab-infra#59](https://github.com/salehihassen/homelab-infra/pull/59), [salehihassen/homelab-infra#62](https://github.com/salehihassen/homelab-infra/pull/62), [salehihassen/homelab-infra#63](https://github.com/salehihassen/homelab-infra/pull/63), [salehihassen/homelab-infra#64](https://github.com/salehihassen/homelab-infra/pull/64), [salehihassen/homelab-infra#65](https://github.com/salehihassen/homelab-infra/pull/65), [salehihassen/jobtrail#3](https://github.com/salehihassen/jobtrail/pull/3) |
+| Claude Opus 5.5 | [salehihassen/homelab-infra#57](https://github.com/salehihassen/homelab-infra/pull/57), [salehihassen/homelab-infra#59](https://github.com/salehihassen/homelab-infra/pull/59), [salehihassen/homelab-infra#62](https://github.com/salehihassen/homelab-infra/pull/62), [salehihassen/homelab-infra#63](https://github.com/salehihassen/homelab-infra/pull/63), [salehihassen/homelab-infra#64](https://github.com/salehihassen/homelab-infra/pull/64), [salehihassen/homelab-infra#65](https://github.com/salehihassen/homelab-infra/pull/65), [salehihassen/homelab-infra#67](https://github.com/salehihassen/homelab-infra/pull/67), [salehihassen/homelab-infra#73](https://github.com/salehihassen/homelab-infra/pull/73), [salehihassen/homelab-infra#75](https://github.com/salehihassen/homelab-infra/pull/75), [salehihassen/jobtrail#3](https://github.com/salehihassen/jobtrail/pull/3), [salehihassen/jobtrail#4](https://github.com/salehihassen/jobtrail/pull/4), [salehihassen/jobtrail#5](https://github.com/salehihassen/jobtrail/pull/5) |
+| Claude Opus 5.6 | [salehihassen/homelab-infra#68](https://github.com/salehihassen/homelab-infra/pull/68), [salehihassen/homelab-infra#69](https://github.com/salehihassen/homelab-infra/pull/69), [salehihassen/homelab-infra#72](https://github.com/salehihassen/homelab-infra/pull/72), [salehihassen/homelab-infra#73](https://github.com/salehihassen/homelab-infra/pull/73) |
+| Gemini 4 Neon | [salehihassen/homelab-infra#72](https://github.com/salehihassen/homelab-infra/pull/72), [salehihassen/homelab-infra#73](https://github.com/salehihassen/homelab-infra/pull/73), [salehihassen/homelab-infra#75](https://github.com/salehihassen/homelab-infra/pull/75) |
 | GPT-6.3 Astra | [salehihassen/homelab-infra#56](https://github.com/salehihassen/homelab-infra/pull/56), [salehihassen/homelab-infra#70](https://github.com/salehihassen/homelab-infra/pull/70), [salehihassen/homelab-infra#72](https://github.com/salehihassen/homelab-infra/pull/72) |
-| Claude Opus 5.6 | [salehihassen/homelab-infra#72](https://github.com/salehihassen/homelab-infra/pull/72) |
-| Gemini 4 Neon | [salehihassen/homelab-infra#72](https://github.com/salehihassen/homelab-infra/pull/72) |
+| GPT-6.2 Sol | [salehihassen/homelab-infra#73](https://github.com/salehihassen/homelab-infra/pull/73), [salehihassen/homelab-infra#75](https://github.com/salehihassen/homelab-infra/pull/75) |
 
 </details>
 
 <details>
 <summary>How this is measured</summary>
 
-Rolling seven-day window: **2026-12-21 00:00 UTC → 2026-12-28 00:00 UTC**. Updated daily.
+Rolling seven-day window: **2026-12-22 00:00 UTC → 2026-12-29 00:00 UTC**. Updated daily.
 
 My authored, non-merge commits on default branches of public repositories I own, plus any explicitly included public projects. Forks are excluded unless explicitly included. Shared commits are counted once. Commit time determines the window; unmerged branches and coauthor credits are not included.
 
