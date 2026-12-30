@@ -1,5 +1,5 @@
 {
-  "commits": 24,
+  "commits": 30,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/jobtrail",
@@ -14,8 +14,8 @@
     },
     {
       "name": "Python",
-      "additions": 2151,
-      "deletions": 975,
+      "additions": 2260,
+      "deletions": 976,
       "color": "#3572a5"
     },
     {
@@ -38,18 +38,18 @@
     },
     {
       "name": "Shell",
-      "additions": 9,
-      "deletions": 5,
+      "additions": 11,
+      "deletions": 6,
       "color": "#89e051"
     }
   ],
-  "additions": 11549,
-  "deletions": 1038,
-  "since": "2026-12-22T00:00:00.000Z",
-  "until": "2026-12-29T00:00:00.000Z",
+  "additions": 11660,
+  "deletions": 1040,
+  "since": "2026-12-23T00:00:00.000Z",
+  "until": "2026-12-30T00:00:00.000Z",
   "aiCredits": {
-    "total": 18,
-    "credited": 17,
+    "total": 24,
+    "credited": 21,
     "models": [
       {
         "name": "Claude Opus 5.5",
@@ -84,6 +84,10 @@
           },
           {
             "repository": "salehihassen/homelab-infra",
+            "number": 71
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
             "number": 73
           },
           {
@@ -101,6 +105,31 @@
           {
             "repository": "salehihassen/jobtrail",
             "number": 5
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.2 Sol",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 73
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 74
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 75
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 76
+          },
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 78
           }
         ]
       },
@@ -156,19 +185,6 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 72
-          }
-        ]
-      },
-      {
-        "name": "GPT-6.2 Sol",
-        "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 73
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 75
           }
         ]
       }
