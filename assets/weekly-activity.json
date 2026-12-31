@@ -14,8 +14,8 @@
     },
     {
       "name": "Python",
-      "additions": 2260,
-      "deletions": 976,
+      "additions": 1848,
+      "deletions": 103,
       "color": "#3572a5"
     },
     {
@@ -31,44 +31,32 @@
       "color": "#b084eb"
     },
     {
-      "name": "Nix",
-      "additions": 13,
-      "deletions": 2,
-      "color": "#7e7eff"
+      "name": "Shell",
+      "additions": 49,
+      "deletions": 73,
+      "color": "#89e051"
     },
     {
-      "name": "Shell",
-      "additions": 11,
-      "deletions": 6,
-      "color": "#89e051"
+      "name": "Nix",
+      "additions": 32,
+      "deletions": 1,
+      "color": "#7e7eff"
     }
   ],
-  "additions": 11660,
-  "deletions": 1040,
-  "since": "2026-12-23T00:00:00.000Z",
-  "until": "2026-12-30T00:00:00.000Z",
+  "additions": 11305,
+  "deletions": 233,
+  "since": "2026-12-24T00:00:00.000Z",
+  "until": "2026-12-31T00:00:00.000Z",
   "aiCredits": {
     "total": 24,
-    "credited": 21,
+    "credited": 17,
     "models": [
       {
         "name": "Claude Opus 5.5",
         "pullRequests": [
           {
             "repository": "salehihassen/homelab-infra",
-            "number": 57
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
             "number": 59
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 62
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 63
           },
           {
             "repository": "salehihassen/homelab-infra",
@@ -174,10 +162,6 @@
       {
         "name": "GPT-6.3 Astra",
         "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 56
-          },
           {
             "repository": "salehihassen/homelab-infra",
             "number": 70
