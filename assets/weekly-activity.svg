@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="344" viewBox="0 0 840 344" role="img" aria-labelledby="title desc">
   <title id="title">Languages in my past seven days of public commits</title>
-  <desc id="desc">TypeScript: 8,846 lines added, 53 deleted; Python: 1,848 lines added, 103 deleted; JavaScript: 266 lines added, 3 deleted; CSS: 264 lines added, 0 deleted; Shell: 49 lines added, 73 deleted; Nix: 32 lines added, 1 deleted</desc>
+  <desc id="desc">TypeScript: 8,846 lines added, 53 deleted; Python: 1,658 lines added, 80 deleted; JavaScript: 266 lines added, 3 deleted; CSS: 264 lines added, 0 deleted; Shell: 46 lines added, 72 deleted; Nix: 32 lines added, 1 deleted</desc>
   <style>
     .card{fill:#f6f8fa;stroke:#d1d9e0}.text{fill:#1f2328}.muted{fill:#59636e}.track{fill:#d1d9e0}
     text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-size:13px}
@@ -11,29 +11,29 @@
   <text class="muted" x="24" y="54">Share of lines added · deletions tracked separately</text>
   <text class="text" x="24" y="86">TypeScript</text>
     <rect class="track" x="150" y="76" width="420" height="10" rx="5"/>
-    <rect x="150" y="76" width="328.6" height="10" rx="5" fill="#3178c6"/>
-    <text class="text" x="596" y="86">78.2%</text>
+    <rect x="150" y="76" width="334.4" height="10" rx="5" fill="#3178c6"/>
+    <text class="text" x="596" y="86">79.6%</text>
     <text class="muted" x="816" y="86" text-anchor="end">+8,846 / −53</text>
 <text class="text" x="24" y="128">Python</text>
     <rect class="track" x="150" y="118" width="420" height="10" rx="5"/>
-    <rect x="150" y="118" width="68.7" height="10" rx="5" fill="#3572a5"/>
-    <text class="text" x="596" y="128">16.3%</text>
-    <text class="muted" x="816" y="128" text-anchor="end">+1,848 / −103</text>
+    <rect x="150" y="118" width="62.7" height="10" rx="5" fill="#3572a5"/>
+    <text class="text" x="596" y="128">14.9%</text>
+    <text class="muted" x="816" y="128" text-anchor="end">+1,658 / −80</text>
 <text class="text" x="24" y="170">JavaScript</text>
     <rect class="track" x="150" y="160" width="420" height="10" rx="5"/>
-    <rect x="150" y="160" width="9.9" height="10" rx="5" fill="#f1e05a"/>
+    <rect x="150" y="160" width="10.1" height="10" rx="5" fill="#f1e05a"/>
     <text class="text" x="596" y="170">2.4%</text>
     <text class="muted" x="816" y="170" text-anchor="end">+266 / −3</text>
 <text class="text" x="24" y="212">CSS</text>
     <rect class="track" x="150" y="202" width="420" height="10" rx="5"/>
-    <rect x="150" y="202" width="9.8" height="10" rx="5" fill="#b084eb"/>
-    <text class="text" x="596" y="212">2.3%</text>
+    <rect x="150" y="202" width="10.0" height="10" rx="5" fill="#b084eb"/>
+    <text class="text" x="596" y="212">2.4%</text>
     <text class="muted" x="816" y="212" text-anchor="end">+264 / −0</text>
 <text class="text" x="24" y="254">Shell</text>
     <rect class="track" x="150" y="244" width="420" height="10" rx="5"/>
-    <rect x="150" y="244" width="1.8" height="10" rx="5" fill="#89e051"/>
+    <rect x="150" y="244" width="1.7" height="10" rx="5" fill="#89e051"/>
     <text class="text" x="596" y="254">0.4%</text>
-    <text class="muted" x="816" y="254" text-anchor="end">+49 / −73</text>
+    <text class="muted" x="816" y="254" text-anchor="end">+46 / −72</text>
 <text class="text" x="24" y="296">Nix</text>
     <rect class="track" x="150" y="286" width="420" height="10" rx="5"/>
     <rect x="150" y="286" width="1.2" height="10" rx="5" fill="#7e7eff"/>

@@ -1,5 +1,5 @@
 {
-  "commits": 30,
+  "commits": 28,
   "repositories": [
     "salehihassen/homelab-infra",
     "salehihassen/jobtrail",
@@ -14,8 +14,8 @@
     },
     {
       "name": "Python",
-      "additions": 1848,
-      "deletions": 103,
+      "additions": 1658,
+      "deletions": 80,
       "color": "#3572a5"
     },
     {
@@ -32,8 +32,8 @@
     },
     {
       "name": "Shell",
-      "additions": 49,
-      "deletions": 73,
+      "additions": 46,
+      "deletions": 72,
       "color": "#89e051"
     },
     {
@@ -43,29 +43,17 @@
       "color": "#7e7eff"
     }
   ],
-  "additions": 11305,
-  "deletions": 233,
-  "since": "2026-12-24T00:00:00.000Z",
-  "until": "2026-12-31T00:00:00.000Z",
+  "additions": 11112,
+  "deletions": 209,
+  "since": "2026-12-25T00:00:00.000Z",
+  "until": "2027-01-01T00:00:00.000Z",
   "aiCredits": {
-    "total": 24,
-    "credited": 17,
+    "total": 22,
+    "credited": 15,
     "models": [
       {
         "name": "Claude Opus 5.5",
         "pullRequests": [
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 59
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 64
-          },
-          {
-            "repository": "salehihassen/homelab-infra",
-            "number": 65
-          },
           {
             "repository": "salehihassen/homelab-infra",
             "number": 67
@@ -169,6 +157,24 @@
           {
             "repository": "salehihassen/homelab-infra",
             "number": 72
+          }
+        ]
+      },
+      {
+        "name": "Gemini 4 neon (AGY review)",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 87
+          }
+        ]
+      },
+      {
+        "name": "GPT-6.1 (codex-plus/gpt-6.1-sol)",
+        "pullRequests": [
+          {
+            "repository": "salehihassen/homelab-infra",
+            "number": 87
           }
         ]
       }
